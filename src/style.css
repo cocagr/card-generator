@@ -1,0 +1,75 @@
+body {
+    height: 100%;
+    margin: 200px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: green;
+    padding: 20px;
+}
+
+.card {
+    width: 200px;
+    height: 280px;
+    background: white;
+    border-radius: 12px;
+    border: 2px solid black;
+    display: block;
+    position: relative;
+    padding: 12px;
+    box-sizing: border-box;
+    color: black;
+}
+
+.corner {
+    position: absolute;
+    display: flex;
+    flex-direction: column;
+    font-weight: 700;
+    line-height: 1;
+    font-size: 18px;
+}
+
+.top-left {
+    top: 10px;
+    left: 10px;
+}
+
+.bottom-right {
+    bottom: 10px;
+    right: 10px;
+    transform: rotate(180deg);
+}
+
+.rank {
+    font-size: 36px;
+}
+
+.suit {
+    font-size: 36px;
+}
+
+.center {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 100px;
+}
+
+.heart {
+    color: #b00020;
+}
+
+.diamond {
+    color: #b00020;
+}
+
+.spade {
+    color: #111;
+}
+
+.club {
+    color: #111;
+}

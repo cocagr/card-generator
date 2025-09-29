@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Random Card Generator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body onload="generateCard();">
+  <div id="card" class="card">
+    <div class="corner top-left">
+      <span id="value-top" class="rank"></span>
+      <span id="suit-top" class="suit"></span>
+    </div>
+    <div id="suit-center" class="center"></div>
+    <div class="corner bottom-right">
+      <span id="value-bottom" class="rank"></span>
+      <span id="suit-bottom" class="suit"></span>
+    </div>
+  </div>
+
+  <script src="app.js" defer></script>
+</body>
+
+</html>
